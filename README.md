@@ -99,6 +99,7 @@ There are 67 test cases covering forms, alerts, iframes, file upload, drag and d
 Tests that reproduce bugs are marked with `test.fail`, so they appear as passed in the report
 <details>
 <summary>List of bugs </summary>
+  
 | bugNumber | Summary | Priority | Related test | Status |
 |---|---|---|---|---|
 | [BUG-01](https://github.com/Buha-Andrey/automation-qa-portfolio-project/issues/1) | 'Code In It' button is enabled while language list is loading in the Ajax Form | Medium | TC-07 | Open |
