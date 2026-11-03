@@ -148,5 +148,10 @@ npx playwright show-report
 - **3 flaky tests**: in some runs locator error appears while the dialog is open. Mitigated with `retries: 1` in CI; root cause analysis is in progress.
 - Create test cases for Cookies and Session Storage sections.
 
-## Contacts
+## Contact
+
+**Buha Andrii**, QA Engineer
+- LinkedIn: [https://www.linkedin.com/in/buhaandrii/](https://www.linkedin.com/in/buhaandrii/)
+- Email: buha.andrey@gmail.com
+- Telegram: [@Buha_Andrii](https://t.me/Buha_Andrii)
 
