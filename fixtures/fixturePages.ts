@@ -11,6 +11,7 @@ import { FileProcessorPage } from "../pages/FileProcessorPage";
 import { DragAndDropPage } from "../pages/DragAndDropPage";
 import { BasicAuthPage } from "../pages/BasicAuthPage";
 import { BasicAuthApi } from "../api/base-auth.client";
+import { CookiesPage } from "../pages/CookiesPage";
 
 type Fixtures = {
   multipleElementsPage: MultipleElementsPage;
@@ -25,6 +26,7 @@ type Fixtures = {
   dragAndDropPage: DragAndDropPage;
   basicAuthPage: BasicAuthPage;
   basicAuthApi: BasicAuthApi;
+  cookiesPage: CookiesPage;
 };
 
 export const test = base.extend<Fixtures>({
@@ -85,5 +87,9 @@ export const test = base.extend<Fixtures>({
   basicAuthApi: async ({ request }, use) => {
     const basicAuthApi = new BasicAuthApi(request);
     await use(basicAuthApi);
+  },
+  cookiesPage: async ({ page }, use) => {
+    const cookiesPage = new CookiesPage(page);
+    await use(cookiesPage);
   },
 });
