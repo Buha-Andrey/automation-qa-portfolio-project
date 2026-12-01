@@ -1,4 +1,4 @@
-import {  Page } from "@playwright/test";
+import { Page } from "@playwright/test";
 
 export class BasicAuthComponent {
   constructor(private page: Page) {
@@ -47,7 +47,4 @@ export class BasicAuthComponent {
   getNotAuthenticated() {
     return this.page.getByText("You were Not Authenticated");
   }
-
-
-  
 }
