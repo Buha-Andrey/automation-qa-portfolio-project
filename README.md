@@ -99,6 +99,7 @@ There are 67 test cases covering forms, alerts, iframes, file upload, drag and d
 Tests that reproduce bugs are marked with `test.fail`, so they appear as passed in the report
 <details>
 <summary>List of bugs </summary>
+  
 | bugNumber | Summary | Priority | Related test | Status |
 |---|---|---|---|---|
 | [BUG-01](https://github.com/Buha-Andrey/automation-qa-portfolio-project/issues/1) | 'Code In It' button is enabled while language list is loading in the Ajax Form | Medium | TC-07 | Open |
@@ -147,5 +148,10 @@ npx playwright show-report
 - **3 flaky tests**: in some runs locator error appears while the dialog is open. Mitigated with `retries: 1` in CI; root cause analysis is in progress.
 - Create test cases for Cookies and Session Storage sections.
 
-## Contacts
+## Contact
+
+**Buha Andrii**, QA Engineer
+- LinkedIn: [https://www.linkedin.com/in/buhaandrii/](https://www.linkedin.com/in/buhaandrii/)
+- Email: buha.andrey@gmail.com
+- Telegram: [@Buha_Andrii](https://t.me/Buha_Andrii)
 
